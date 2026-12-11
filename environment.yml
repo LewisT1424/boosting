@@ -1,0 +1,12 @@
+name: boosting
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - pandas
+  - scikit-learn
+  - xgboost=3.*
+  - lightgbm=4.*
+  - matplotlib
+  - ipykernel
